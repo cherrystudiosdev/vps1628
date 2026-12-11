@@ -1,0 +1,389 @@
+--- log Started ---
+--- solara 2026 ---
+--- cmd softworks ---
+[2026-12-06 04:14:13] [START]
+[2026-12-06 04:14:13] [WARDEN] START
+[2026-12-06 04:14:13] [WARDEN] 0x1
+[2026-12-06 04:14:13] [WARDEN] 0x2
+[2026-12-06 04:14:13] [WARDEN] 0x3
+[2026-12-06 04:14:14] [WARDEN] 0x4
+[2026-12-06 04:14:14] [WARDEN] END
+[2026-12-06 04:14:14] [BRIDGE] Ready on 127.0.0.1:62570
+[2026-12-06 04:14:14] [START] END
+[2026-12-06 04:14:14] [Client::findMainWindow]: processId: 22480
+[2026-12-06 04:14:14] [CLIENT CONSTRUCTOR]: process_window: 198990
+[2026-12-06 04:14:20] [EXECUTOR.ATTACH] START
+[2026-12-06 04:14:20] [EXECUTOR.ATTACH] client_window=198990
+[2026-12-06 04:14:20] [EXECUTOR.ATTACH] ROBLOX_CHANNEL=
+[2026-12-06 04:14:20] [EXECUTOR.ATTACH] pid=22480
+[2026-12-06 04:14:20] [UTIL]: Path from PID=22480
+[2026-12-06 04:14:20] [UTIL]: Path=C:\Users\TARIK\AppData\Local\Roblox\Versions\version-a6be0dc9d0dd480e\RobloxPlayerBeta.exe
+[2026-12-06 04:14:20] [EXECUTOR.ATTACH] CLIENT INFO:
+[2026-12-06 04:14:20] -> BASE: 140702539382784
+[2026-12-06 04:14:20] -> PID: 22480
+[2026-12-06 04:14:20] [ASSET]: Cache updated for DLCTBL_FRTS
+[2026-12-06 04:14:20] [TP] Poll.
+[2026-12-06 04:14:20] [TASKSCHEDULER.GETYOUNGESTJOB] START SEARCHING FOR JOB: WaitingHybridScriptsJob(Default;Ugc)
+[2026-12-06 04:14:20] [TASKSCHEDULER.GETYOUNGESTJOB] Youngest job found, delta = 179.194035
+[2026-12-06 04:14:20] [JOB.CONSTRUCTOR] CREATING JOB INSTANCE AT ADDRESS: 0x2492916034072
+[2026-12-06 04:14:20] [JOB.CONSTRUCTOR] DATA MODEL HOLDER ADDRESS: 0x2449926829272
+[2026-12-06 04:14:20] [JOB.CONSTRUCTOR] DATA MODEL INSTANCE ADDRESS: 0x2449926829760
+[2026-12-06 04:14:20] [TASKSCHEDULER.GETYOUNGESTJOB] START SEARCHING FOR JOB: Heartbeat(Heartbeat;Ugc)
+[2026-12-06 04:14:20] [TASKSCHEDULER.GETYOUNGESTJOB] Youngest job found, delta = 179.196036
+[2026-12-06 04:14:20] [JOB.CONSTRUCTOR] CREATING JOB INSTANCE AT ADDRESS: 0x2492916003840
+[2026-12-06 04:14:20] [JOB.CONSTRUCTOR] DATA MODEL HOLDER ADDRESS: 0x2449926829272
+[2026-12-06 04:14:20] [JOB.CONSTRUCTOR] DATA MODEL INSTANCE ADDRESS: 0x2449926829760
+[2026-12-06 04:14:20] [TP] DM: 2449926829760
+[2026-12-06 04:14:20] GetChildren: found 158 children.
+[2026-12-06 04:14:20] [TP] ScriptContext: 2492909261008
+[2026-12-06 04:14:20] [TP] GA
+[2026-12-06 04:14:20] [UTIL.GGS] 2449985241296
+[2026-12-06 04:14:20] [TP] GGS: 2449985241296
+[2026-12-06 04:14:21] SUCC: 1
+[2026-12-06 04:14:21] A_1
+[2026-12-06 04:14:21] SUCC: 1
+[2026-12-06 04:14:21] A_1
+[2026-12-06 04:14:21] SUCC: 1
+[2026-12-06 04:14:21] A_1
+[2026-12-06 04:14:21] SUCC: 1
+[2026-12-06 04:14:21] A_1
+[2026-12-06 04:14:21] SUCC: 1
+[2026-12-06 04:14:21] A_1
+[2026-12-06 04:14:21] SUCC: 1
+[2026-12-06 04:14:21] A_1
+[2026-12-06 04:14:21] SUCC: 1
+[2026-12-06 04:14:21] A_1
+[2026-12-06 04:14:21] SUCC: 1
+[2026-12-06 04:14:21] A_1
+[2026-12-06 04:14:21] SUCC: 1
+[2026-12-06 04:14:21] A_1
+[2026-12-06 04:14:22] SUCC: 1
+[2026-12-06 04:14:22] A_1
+[2026-12-06 04:14:22] SUCC: 1
+[2026-12-06 04:14:22] A_1
+[2026-12-06 04:14:22] SUCC: 1
+[2026-12-06 04:14:22] A_1
+[2026-12-06 04:14:23] SUCC: 1
+[2026-12-06 04:14:23] A_1
+[2026-12-06 04:14:23] SUCC: 1
+[2026-12-06 04:14:23] A_1
+[2026-12-06 04:14:24] SUCC: 1
+[2026-12-06 04:14:24] A_1
+[2026-12-06 04:14:24] SUCC: 1
+[2026-12-06 04:14:24] A_1
+[2026-12-06 04:14:24] SUCC: 1
+[2026-12-06 04:14:24] A_1
+[2026-12-06 04:14:24] [TASKSCHEDULER.GETYOUNGESTJOB] START SEARCHING FOR JOB: WaitingHybridScriptsJob(Default;Ugc)
+[2026-12-06 04:14:24] [TASKSCHEDULER.GETYOUNGESTJOB] Youngest job found, delta = 182.794566
+[2026-12-06 04:14:24] [JOB.CONSTRUCTOR] CREATING JOB INSTANCE AT ADDRESS: 0x2492916034072
+[2026-12-06 04:14:24] [JOB.CONSTRUCTOR] DATA MODEL HOLDER ADDRESS: 0x2449926829272
+[2026-12-06 04:14:24] [JOB.CONSTRUCTOR] DATA MODEL INSTANCE ADDRESS: 0x2449926829760
+[2026-12-06 04:14:24] GetChildren: found 158 children.
+[2026-12-06 04:14:24] GetChildren: found 42 children.
+[2026-12-06 04:14:25] SUCC: 1
+[2026-12-06 04:14:25] A_1
+[2026-12-06 04:14:25] SUCC: 1
+[2026-12-06 04:14:25] A_1
+[2026-12-06 04:14:25] InitSC: 140714910246332
+[2026-12-06 04:14:25] [TASKSCHEDULER.GETYOUNGESTJOB] START SEARCHING FOR JOB: Heartbeat(Heartbeat;Ugc)
+[2026-12-06 04:14:25] [TASKSCHEDULER.GETYOUNGESTJOB] Youngest job found, delta = 183.546939
+[2026-12-06 04:14:25] [JOB.CONSTRUCTOR] CREATING JOB INSTANCE AT ADDRESS: 0x2492916003840
+[2026-12-06 04:14:25] [JOB.CONSTRUCTOR] DATA MODEL HOLDER ADDRESS: 0x2449926829272
+[2026-12-06 04:14:25] [JOB.CONSTRUCTOR] DATA MODEL INSTANCE ADDRESS: 0x2449926829760
+[2026-12-06 04:14:25] Out
+[2026-12-06 04:14:25] [+] Execution thread: 2450074847904
+[2026-12-06 04:14:25] Init
+[2026-12-06 04:14:25] [BRIDGE]: Console
+[2026-12-06 04:14:25] {"state":1,"thumb":"https://thumbnails.roblox.com/v1/users/avatar-headshot?userIds=11975046294&size=180x180&format=Png","username":"x8hmx","userId":"11975046294","client_id":"22480"}
+[2026-12-06 04:14:25] [BRIDGE | Ready]: Autoexec
+[2026-12-06 04:14:25] [BRIDGE | Ready]: Queued Scripts
+[2026-12-06 04:14:25] [BRIDGE | Ready]: Done
+[2026-12-06 04:14:25] SUCC: 1
+[2026-12-06 04:14:25] A_1
+[2026-12-06 04:14:25] [TASKSCHEDULER.GETYOUNGESTJOB] START SEARCHING FOR JOB: Heartbeat(Heartbeat;Ugc)
+[2026-12-06 04:14:25] [TASKSCHEDULER.GETYOUNGESTJOB] Youngest job found, delta = 183.844677
+[2026-12-06 04:14:25] [JOB.CONSTRUCTOR] CREATING JOB INSTANCE AT ADDRESS: 0x2492916003840
+[2026-12-06 04:14:25] [JOB.CONSTRUCTOR] DATA MODEL HOLDER ADDRESS: 0x2449926829272
+[2026-12-06 04:14:25] [JOB.CONSTRUCTOR] DATA MODEL INSTANCE ADDRESS: 0x2449926829760
+[2026-12-06 04:14:25] [TP] Done.
+[2026-12-06 04:14:25] [TP] Poll done.
+[2026-12-06 04:14:58] [BRIDGE]: /execute_script called.
+[2026-12-06 04:14:58] [BRIDGE]: /execute_script | src size: 98
+[2026-12-06 04:14:58] [BRIDGE]: internal_request
+[2026-12-06 04:14:59] [BRIDGE]: compile
+[2026-12-06 04:15:00] [BRIDGE]: isfolder
+[2026-12-06 04:15:00] [BRIDGE]: isfolder
+[2026-12-06 04:15:00] [BRIDGE]: isfile
+[2026-12-06 04:15:00] [BRIDGE]: isfile
+[2026-12-06 04:15:00] [BRIDGE]: isfile
+[2026-12-06 04:15:00] [BRIDGE]: isfile
+[2026-12-06 04:15:00] [BRIDGE]: isfile
+[2026-12-06 04:15:00] [BRIDGE]: isfile
+[2026-12-06 04:15:00] [BRIDGE]: isfile
+[2026-12-06 04:15:00] [BRIDGE]: isfile
+[2026-12-06 04:15:00] [BRIDGE]: isfile
+[2026-12-06 04:15:00] [BRIDGE]: isfile
+[2026-12-06 04:15:00] [BRIDGE]: isfile
+[2026-12-06 04:15:00] [BRIDGE]: isfile
+[2026-12-06 04:15:00] [BRIDGE]: isfile
+[2026-12-06 04:15:00] [BRIDGE]: getcustomasset
+[2026-12-06 04:15:00] [UTIL]: Path from PID=22480
+[2026-12-06 04:15:00] [UTIL]: Path=C:\Users\TARIK\AppData\Local\Roblox\Versions\version-a6be0dc9d0dd480e\RobloxPlayerBeta.exe
+[2026-12-06 04:15:00] [BRIDGE]: getcustomasset
+[2026-12-06 04:15:00] [UTIL]: Path from PID=22480
+[2026-12-06 04:15:00] [UTIL]: Path=C:\Users\TARIK\AppData\Local\Roblox\Versions\version-a6be0dc9d0dd480e\RobloxPlayerBeta.exe
+[2026-12-06 04:15:00] [BRIDGE]: getcustomasset
+[2026-12-06 04:15:00] [UTIL]: Path from PID=22480
+[2026-12-06 04:15:00] [UTIL]: Path=C:\Users\TARIK\AppData\Local\Roblox\Versions\version-a6be0dc9d0dd480e\RobloxPlayerBeta.exe
+[2026-12-06 04:15:00] [BRIDGE]: getcustomasset
+[2026-12-06 04:15:00] [UTIL]: Path from PID=22480
+[2026-12-06 04:15:00] [UTIL]: Path=C:\Users\TARIK\AppData\Local\Roblox\Versions\version-a6be0dc9d0dd480e\RobloxPlayerBeta.exe
+[2026-12-06 04:15:00] [BRIDGE]: getcustomasset
+[2026-12-06 04:15:00] [UTIL]: Path from PID=22480
+[2026-12-06 04:15:00] [UTIL]: Path=C:\Users\TARIK\AppData\Local\Roblox\Versions\version-a6be0dc9d0dd480e\RobloxPlayerBeta.exe
+[2026-12-06 04:15:00] [BRIDGE]: getcustomasset
+[2026-12-06 04:15:00] [UTIL]: Path from PID=22480
+[2026-12-06 04:15:00] [UTIL]: Path=C:\Users\TARIK\AppData\Local\Roblox\Versions\version-a6be0dc9d0dd480e\RobloxPlayerBeta.exe
+[2026-12-06 04:15:00] [BRIDGE]: getcustomasset
+[2026-12-06 04:15:00] [UTIL]: Path from PID=22480
+[2026-12-06 04:15:00] [UTIL]: Path=C:\Users\TARIK\AppData\Local\Roblox\Versions\version-a6be0dc9d0dd480e\RobloxPlayerBeta.exe
+[2026-12-06 04:15:00] [BRIDGE]: getcustomasset
+[2026-12-06 04:15:00] [UTIL]: Path from PID=22480
+[2026-12-06 04:15:00] [UTIL]: Path=C:\Users\TARIK\AppData\Local\Roblox\Versions\version-a6be0dc9d0dd480e\RobloxPlayerBeta.exe
+[2026-12-06 04:15:00] [BRIDGE]: getcustomasset
+[2026-12-06 04:15:00] [UTIL]: Path from PID=22480
+[2026-12-06 04:15:00] [UTIL]: Path=C:\Users\TARIK\AppData\Local\Roblox\Versions\version-a6be0dc9d0dd480e\RobloxPlayerBeta.exe
+[2026-12-06 04:15:00] [BRIDGE]: getcustomasset
+[2026-12-06 04:15:00] [UTIL]: Path from PID=22480
+[2026-12-06 04:15:00] [UTIL]: Path=C:\Users\TARIK\AppData\Local\Roblox\Versions\version-a6be0dc9d0dd480e\RobloxPlayerBeta.exe
+[2026-12-06 04:15:00] [BRIDGE]: getcustomasset
+[2026-12-06 04:15:00] [UTIL]: Path from PID=22480
+[2026-12-06 04:15:00] [UTIL]: Path=C:\Users\TARIK\AppData\Local\Roblox\Versions\version-a6be0dc9d0dd480e\RobloxPlayerBeta.exe
+[2026-12-06 04:15:00] [BRIDGE]: getcustomasset
+[2026-12-06 04:15:00] [UTIL]: Path from PID=22480
+[2026-12-06 04:15:00] [UTIL]: Path=C:\Users\TARIK\AppData\Local\Roblox\Versions\version-a6be0dc9d0dd480e\RobloxPlayerBeta.exe
+[2026-12-06 04:15:00] [BRIDGE]: getcustomasset
+[2026-12-06 04:15:00] [UTIL]: Path from PID=22480
+[2026-12-06 04:15:00] [UTIL]: Path=C:\Users\TARIK\AppData\Local\Roblox\Versions\version-a6be0dc9d0dd480e\RobloxPlayerBeta.exe
+[2026-12-06 04:15:00] [BRIDGE]: getcustomasset
+[2026-12-06 04:15:00] [UTIL]: Path from PID=22480
+[2026-12-06 04:15:00] [UTIL]: Path=C:\Users\TARIK\AppData\Local\Roblox\Versions\version-a6be0dc9d0dd480e\RobloxPlayerBeta.exe
+[2026-12-06 04:15:00] [BRIDGE]: getcustomasset
+[2026-12-06 04:15:00] [UTIL]: Path from PID=22480
+[2026-12-06 04:15:00] [UTIL]: Path=C:\Users\TARIK\AppData\Local\Roblox\Versions\version-a6be0dc9d0dd480e\RobloxPlayerBeta.exe
+[2026-12-06 04:15:00] [BRIDGE]: getcustomasset
+[2026-12-06 04:15:00] [UTIL]: Path from PID=22480
+[2026-12-06 04:15:00] [UTIL]: Path=C:\Users\TARIK\AppData\Local\Roblox\Versions\version-a6be0dc9d0dd480e\RobloxPlayerBeta.exe
+[2026-12-06 04:15:00] [BRIDGE]: getcustomasset
+[2026-12-06 04:15:00] [UTIL]: Path from PID=22480
+[2026-12-06 04:15:00] [UTIL]: Path=C:\Users\TARIK\AppData\Local\Roblox\Versions\version-a6be0dc9d0dd480e\RobloxPlayerBeta.exe
+[2026-12-06 04:15:00] [BRIDGE]: getcustomasset
+[2026-12-06 04:15:00] [UTIL]: Path from PID=22480
+[2026-12-06 04:15:00] [UTIL]: Path=C:\Users\TARIK\AppData\Local\Roblox\Versions\version-a6be0dc9d0dd480e\RobloxPlayerBeta.exe
+[2026-12-06 04:15:00] [BRIDGE]: getcustomasset
+[2026-12-06 04:15:00] [UTIL]: Path from PID=22480
+[2026-12-06 04:15:00] [UTIL]: Path=C:\Users\TARIK\AppData\Local\Roblox\Versions\version-a6be0dc9d0dd480e\RobloxPlayerBeta.exe
+[2026-12-06 04:15:00] [BRIDGE]: getcustomasset
+[2026-12-06 04:15:00] [UTIL]: Path from PID=22480
+[2026-12-06 04:15:00] [UTIL]: Path=C:\Users\TARIK\AppData\Local\Roblox\Versions\version-a6be0dc9d0dd480e\RobloxPlayerBeta.exe
+[2026-12-06 04:15:00] [BRIDGE]: isfile
+[2026-12-06 04:15:00] [BRIDGE]: readfile
+[2026-12-06 04:15:00] [BRIDGE]: internal_request
+[2026-12-06 04:18:10] [BRIDGE]: /execute_script called.
+[2026-12-06 04:18:10] [BRIDGE]: /execute_script | src size: 101
+[2026-12-06 04:18:10] [BRIDGE]: internal_request
+[2026-12-06 04:18:10] [BRIDGE]: compile
+[2026-12-06 04:18:10] [BRIDGE]: internal_request
+[2026-12-06 04:18:11] [BRIDGE]: compile
+[2026-12-06 04:18:11] [BRIDGE]: internal_request
+[2026-12-06 04:18:13] [BRIDGE]: compile
+[2026-12-06 04:18:14] [BRIDGE]: compile
+[2026-12-06 04:18:15] [BRIDGE]: isfile
+[2026-12-06 04:18:15] [BRIDGE]: isfile
+[2026-12-06 04:18:15] [BRIDGE]: isfile
+[2026-12-06 04:18:15] [BRIDGE]: gethwid
+[2026-12-06 04:18:15] [BRIDGE]: internal_request
+[2026-12-06 04:18:15] [BRIDGE]: isfile
+[2026-12-06 04:18:15] [BRIDGE]: isfile
+[2026-12-06 04:18:15] [BRIDGE]: internal_request
+[2026-12-06 04:18:15] [BRIDGE]: isfolder
+[2026-12-06 04:18:15] [BRIDGE]: makefolder
+[2026-12-06 04:18:15] [BRIDGE]: isfolder
+[2026-12-06 04:18:15] [BRIDGE]: makefolder
+[2026-12-06 04:18:15] [BRIDGE]: isfolder
+[2026-12-06 04:18:15] [BRIDGE]: makefolder
+[2026-12-06 04:18:15] [BRIDGE]: writefile
+[2026-12-06 04:18:19] [BRIDGE]: isfolder
+[2026-12-06 04:18:19] [BRIDGE]: writefile
+[2026-12-06 04:18:19] [BRIDGE]: setclipboard
+[2026-12-06 04:18:20] [BRIDGE]: internal_request
+[2026-12-06 04:18:22] [BRIDGE]: internal_request
+[2026-12-06 04:18:27] [BRIDGE]: isfolder
+[2026-12-06 04:18:27] [BRIDGE]: writefile
+[2026-12-06 04:18:27] [BRIDGE]: setclipboard
+[2026-12-06 04:18:52] [BRIDGE]: internal_request
+[2026-12-06 04:18:59] [BRIDGE]: internal_request
+[2026-12-06 04:19:00] [BRIDGE]: isfolder
+[2026-12-06 04:19:00] [BRIDGE]: isfolder
+[2026-12-06 04:19:00] [BRIDGE]: isfolder
+[2026-12-06 04:19:00] [BRIDGE]: writefile
+[2026-12-06 04:19:01] [BRIDGE]: isfile
+[2026-12-06 04:19:01] [BRIDGE]: isfile
+[2026-12-06 04:19:01] [BRIDGE]: internal_request
+[2026-12-06 04:19:01] [BRIDGE]: compile
+[2026-12-06 04:19:01] [BRIDGE]: internal_request
+[2026-12-06 04:19:02] [BRIDGE]: compile
+[2026-12-06 04:19:02] [BRIDGE]: internal_request
+[2026-12-06 04:19:04] [BRIDGE]: hash
+[2026-12-06 04:19:04] [BRIDGE]: hash
+[2026-12-06 04:19:04] [BRIDGE]: base64decode
+[2026-12-06 04:19:04] [BRIDGE]: base64decode
+[2026-12-06 04:19:04] [BRIDGE]: lz4compress
+[2026-12-06 04:19:04] [BRIDGE]: lz4decompress
+[2026-12-06 04:19:04] [BRIDGE]: hash
+[2026-12-06 04:19:04] [BRIDGE]: hash
+[2026-12-06 04:19:04] [BRIDGE]: base64decode
+[2026-12-06 04:19:04] [BRIDGE]: base64decode
+[2026-12-06 04:19:04] [BRIDGE]: internal_request
+[2026-12-06 04:19:04] [BRIDGE]: compile
+[2026-12-06 04:19:04] [BRIDGE]: Console
+[2026-12-06 04:19:04] [BRIDGE]: gethwid
+[2026-12-06 04:19:04] [BRIDGE]: internal_request
+[2026-12-06 04:19:04] [BRIDGE]: Console
+[2026-12-06 04:19:04] [BRIDGE]: hash
+[2026-12-06 04:19:04] [BRIDGE]: hash
+[2026-12-06 04:19:04] [BRIDGE]: base64decode
+[2026-12-06 04:19:04] [BRIDGE]: base64decode
+[2026-12-06 04:19:04] [BRIDGE]: hash
+[2026-12-06 04:19:04] [BRIDGE]: hash
+[2026-12-06 04:19:04] [BRIDGE]: hash
+[2026-12-06 04:19:05] [BRIDGE]: hash
+[2026-12-06 04:19:05] [BRIDGE]: internal_request
+[2026-12-06 04:19:05] [BRIDGE]: hash
+[2026-12-06 04:19:05] [BRIDGE]: hash
+[2026-12-06 04:19:05] [BRIDGE]: base64decode
+[2026-12-06 04:19:05] [BRIDGE]: base64decode
+[2026-12-06 04:19:05] [BRIDGE]: hash
+[2026-12-06 04:19:05] [BRIDGE]: hash
+[2026-12-06 04:19:05] [BRIDGE]: hash
+[2026-12-06 04:19:05] [BRIDGE]: hash
+[2026-12-06 04:19:05] [BRIDGE]: internal_request
+[2026-12-06 04:19:05] [BRIDGE]: internal_request
+[2026-12-06 04:19:06] [BRIDGE]: hash
+[2026-12-06 04:19:06] [BRIDGE]: hash
+[2026-12-06 04:19:06] [BRIDGE]: base64decode
+[2026-12-06 04:19:06] [BRIDGE]: base64decode
+[2026-12-06 04:19:06] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: base64decode
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: hash
+[2026-12-06 04:19:07] [BRIDGE]: lz4decompress
+[2026-12-06 04:19:08] [BRIDGE]: hash
+[2026-12-06 04:19:08] [BRIDGE]: hash
+[2026-12-06 04:19:08] [BRIDGE]: base64decode
+[2026-12-06 04:19:08] [BRIDGE]: base64decode
+[2026-12-06 04:19:08] [BRIDGE]: compile
+[2026-12-06 04:19:09] [BRIDGE]: internal_request
+[2026-12-06 04:19:09] [BRIDGE]: Console
+[2026-12-06 04:19:09] [BRIDGE]: internal_request
+[2026-12-06 04:19:10] [BRIDGE]: internal_request
+[2026-12-06 04:19:10] [BRIDGE]: compile
+[2026-12-06 04:19:10] [BRIDGE]: Console
+[2026-12-06 04:19:10] [BRIDGE]: Console
+[2026-12-06 04:19:15] [BRIDGE]: internal_request
+[2026-12-06 04:19:16] [BRIDGE]: Console
+[2026-12-06 04:19:17] [BRIDGE]: Console
+[2026-12-06 04:19:17] [BRIDGE]: internal_request
+[2026-12-06 04:19:18] [BRIDGE]: Console
+[2026-12-06 04:19:19] [BRIDGE]: Console
+[2026-12-06 04:19:20] [BRIDGE]: Console
+[2026-12-06 04:19:20] [BRIDGE]: Console
+[2026-12-06 04:19:20] [BRIDGE]: Console
+[2026-12-06 04:19:22] [BRIDGE]: Console
+[2026-12-06 04:19:22] [BRIDGE]: Console
+[2026-12-06 04:19:22] [BRIDGE]: internal_request
+[2026-12-06 04:19:23] [BRIDGE]: Console
+[2026-12-06 04:19:23] [BRIDGE]: Console
+[2026-12-06 04:19:24] [BRIDGE]: Console
+[2026-12-06 04:19:24] [BRIDGE]: Console
+[2026-12-06 04:19:24] [BRIDGE]: Console
+[2026-12-06 04:19:28] [BRIDGE]: internal_request
+[2026-12-06 04:19:32] [BRIDGE]: Console
+[2026-12-06 04:19:33] [BRIDGE]: Console
+[2026-12-06 04:19:35] [BRIDGE]: Console
+[2026-12-06 04:19:35] [BRIDGE]: Console
+[2026-12-06 04:19:35] [BRIDGE]: Console
+[2026-12-06 04:19:36] [BRIDGE]: Console
+[2026-12-06 04:19:41] [BRIDGE]: Console
+[2026-12-06 04:19:42] [BRIDGE]: Console
+[2026-12-06 04:19:43] [BRIDGE]: Console
+[2026-12-06 04:19:44] [BRIDGE]: Console
+[2026-12-06 04:19:44] [BRIDGE]: Console
+[2026-12-06 04:19:45] [BRIDGE]: Console
+[2026-12-06 04:19:46] [BRIDGE]: internal_request
+[2026-12-06 04:19:46] {"state":2,"thumb":"","username":"x8hmx","userId":"11975046294","client_id":"22480"}
+[2026-12-06 04:19:46] [TP_IA] Poll.
+[2026-12-06 04:20:33] [TP] Client removed during poll.
+[2026-12-06 04:20:33] [TP] Poll done.
